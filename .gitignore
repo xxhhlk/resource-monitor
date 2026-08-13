@@ -1,0 +1,39 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# 虚拟环境（已预装 .venv，不入库；克隆后自行创建）
+.venv/
+venv/
+env/
+
+# ---------- 运行时生成的数据 ----------
+# SQLite 采样历史库及其 WAL/SHM 临时文件
+resource_history.db
+resource_history.db-wal
+resource_history.db-shm
+
+# 运行时配置（首次运行自动生成，含本地偏好，不入库）
+resource_monitor_config.json
+
+# ---------- 打包产物 ----------
+dist/
+build/
+*.exe
+*.spec
+
+# ---------- 日志 ----------
+*.log
+
+# ---------- 编辑器 / IDE ----------
+.idea/
+.vscode/
+*.swp
+
+# ---------- 系统 / 杂项 ----------
+# Windows 快捷方式（机器相关，不入库）
+运行.lnk
+Thumbs.db
+.DS_Store
