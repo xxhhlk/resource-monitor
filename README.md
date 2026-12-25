@@ -1,5 +1,9 @@
 # 资源监视器
 
+<!-- no-claude-badge:start -->
+[![Anthropic Claude: Opted Out](https://img.shields.io/badge/Anthropic_Claude-Opted_Out-dc2626.svg)](./CLAUDE.md)
+<!-- no-claude-badge:end -->
+
 > **说明**：本文档及项目代码注释由 AI 辅助生成与完善。
 
 类似 SVP 性能监视器的轻量桌面工具，只保留 **CPU** 和 **内存** 两块波形图，外加进程占用 Top 5 面板。基于 PySide6，原生 Windows 体验，深浅色主题自适应。
